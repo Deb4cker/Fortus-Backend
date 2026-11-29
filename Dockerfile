@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM maven:3.10-eclipse-temurin-27 AS build
+FROM maven:3.10-eclipse-temurin-25 AS build
 
 WORKDIR /workspace
 
@@ -12,7 +12,7 @@ COPY src ./src
 RUN --mount=type=cache,target=/root/.m2 \
     mvn -B -DskipTests package
 
-FROM eclipse-temurin:27-jre
+FROM eclipse-temurin:25-jre
 
 WORKDIR /app
 
