@@ -7,14 +7,13 @@ import lombok.NoArgsConstructor;
 
 import java.util.List;
 
-import static com.pmnato.fortus.commons.constants.EntityName.CATEGORIES;
 import static com.pmnato.fortus.commons.constants.EntityName.CATEGORY;
 
 @Entity
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-@Table(name = CATEGORIES)
+@Table(name = CATEGORY)
 public class Category
 {
     @Id
