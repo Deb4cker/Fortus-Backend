@@ -55,6 +55,13 @@
 			<scope>test</scope>
 		</dependency>
 
+		<!-- Spring Modulith -->
+		<dependency>
+			<groupId>org.springframework.modulith</groupId>
+			<artifactId>spring-modulith-starter-core</artifactId>
+			<version>2.2.0</version>
+		</dependency>
+
 		<!-- persistence dependencies -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
