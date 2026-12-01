@@ -10,7 +10,6 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-
 @AllArgsConstructor
 public abstract class BaseController<TDto extends Dto, TRequest extends Request>
 {
